@@ -1,5 +1,6 @@
 import Image from "next/image";
 import WaitlistForm from "@/components/WaitlistForm";
+import PreviewImage from "@/components/PreviewImage";
 import styles from "./page.module.css";
 
 export default function Home() {
@@ -97,15 +98,7 @@ export default function Home() {
           <div className={styles.previewContainer}>
             {/* We will use a placeholder or the generated mockup here */}
             <div className={styles.mockupWrapper}>
-              <img 
-                src="/dashboard.png" 
-                alt="HookLab AI Dashboard Preview" 
-                className={styles.mockupImage} 
-                onError={(e) => {
-                  e.currentTarget.style.display = 'none';
-                  e.currentTarget.parentElement?.classList.add(styles.mockupFallback);
-                }}
-              />
+              <PreviewImage />
               <div className={styles.fallbackText}>Product Preview UI</div>
             </div>
           </div>
