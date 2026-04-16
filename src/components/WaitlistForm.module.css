@@ -1,0 +1,24 @@
+.formGroup {
+  display: flex;
+  gap: 12px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.successMessage {
+  background-color: rgba(112, 0, 255, 0.1);
+  border: 1px solid rgba(112, 0, 255, 0.2);
+  color: #fff;
+  padding: 16px 24px;
+  border-radius: 12px;
+  font-weight: 500;
+  text-align: center;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+@media (max-width: 600px) {
+  .formGroup {
+    flex-direction: column;
+  }
+}
